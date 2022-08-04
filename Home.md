@@ -1,1 +1,1 @@
-[url schemas](skyticket://skyticket.jp)
+[url schema](skyticket://skyticket.jp)
